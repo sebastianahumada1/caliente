@@ -1,0 +1,8 @@
+
+{
+  "name": "Caliente Tours Miami",
+  "description": "Premium luxury yacht booking platform in Miami with a vibrant neon-retro aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
